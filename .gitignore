@@ -35,9 +35,14 @@ ENV/
 .DS_Store
 Thumbs.db
 
-# Jupyter Notebook
+# Jupyter Notebook (the notebooks themselves are tracked)
 .ipynb_checkpoints
-*.ipynb
 
 # Logs
 *.log 
+
+# Experiment artefacts
+.venv/
+.pytest_cache/
+results/_checkpoints/
+*.joblib
